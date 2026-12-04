@@ -1,6 +1,6 @@
 # Raman Analysis of Wool Fibers
 
-[![Paper](https://img.shields.io/badge/Paper-DOI-blue)](doi=10.1021/acs.nanolett.6c04897)
+[![Paper](https://img.shields.io/badge/Paper-DOI-blue)](https://doi.org/10.1021/acs.nanolett.6c04897)
 [![Dataset](https://img.shields.io/badge/Data-Zenodo-green)](https://doi.org/10.5281/zenodo.21829161)
 
 Raman analysis code of amide I region and disulfide conformers in treated wool fibers for **Distinct Surface and Network Responses in Chemically Modified Keratin Fibers** (*Nano Letters*, 2026). 
